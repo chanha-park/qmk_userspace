@@ -44,11 +44,11 @@
       "KC_SLSH",
       "RSFT_T(KC_BSPC)",
       "LGUI_T(KC_LBRC)",
-      "KC_LALT",
-      "KC_SPC",
       "KC_ENT",
+      "KC_SPC",
+      "KC_SPC",
       "MO(1)",
-      "RALT_T(KC_RBRC)"
+      "LALT_T(KC_RBRC)"
     ],
     [
       "KC_GRV",
