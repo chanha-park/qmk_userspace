@@ -26,6 +26,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #define TAPPING_TERM 150
 
+#define HOLD_ON_OTHER_KEY_PRESS
+
 /*
  * Feature disable options
  *  These options are also useful to firmware size reduction.
